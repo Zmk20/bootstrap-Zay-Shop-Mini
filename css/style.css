@@ -1,0 +1,10 @@
+.shop{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+.shop .card{
+    padding: 10px;
+    flex: 1 1 20rem;
+   
+}
